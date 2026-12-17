@@ -1,8 +1,5 @@
 site_name: 开源软件开发课程文档
-site_description: 基于MkDocs构建的课程实践网站
-theme:
-  name: material
-
+site_url: https://wpxyxy0601.github.io/my-docs/
 nav:
   - 首页: index.md
   - 关于: about.md

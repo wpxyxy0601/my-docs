@@ -1,16 +1,8 @@
-site_name: 我的文档
-site_url: https://wpxyxy0601.github.io/my-docs/
-nav:
-  - 首页: index.md
-  - 关于: about.md
-  - 指南: guide.md
-  - API: api.md
-
 name: Deploy MkDocs to GitHub Pages
 on:
   push:
     branches:
-      - main  # 仅main分支推送触发
+      - main
     paths:
       - 'docs/**'
       - 'mkdocs.yml'
